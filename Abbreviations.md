@@ -1,4 +1,6 @@
-**UI** - user interface of Gamified Tasks
-**Preview** - preview mode window
-**Editor** - editing mode window
-**Craft tag** - tags which you use for crafting tasks (`#every`, `#count` etc)
+**UI** - Gamified Tasks User Interface  
+**Preview** - Preview Mode Window  
+**Editor** - Editing Mode Window  
+**Craft tag** - Crafting Task Tags (`#every`, `#count`, etc.)  
+**Active File** Mode - Display tasks from current notes  
+**Recurring** Mode - Display tasks recurring today
