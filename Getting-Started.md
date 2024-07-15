@@ -3,6 +3,14 @@ With this plugin, you can efficiently manage your tasks using a variety of craft
 
 ## Task Tracking
 
+## How to create task?
+
+Just create a task in any note of your vault, like in example below:
+
+```markdown
+- [ ] markdown task
+```
+
 ### Available Craft Tags
 
 In the plugin, use `#tags` to craft your tasks. Here's what you can use:
