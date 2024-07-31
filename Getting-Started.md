@@ -15,9 +15,10 @@ Just create a task in any note of your vault, like in example below:
 
 In the plugin, use `#tags` to craft your tasks. Here's what you can use:
 
-- **Counter**: `#count/current/goal` (e.g., `#count/1/4`)
+- **Counter**: `#count/current/goal` (e.g., `#count/3` | `#count/1/4`)
 - **Recurrence**: `#every/recurrence` (e.g., `#every/day` | `#every/week`)
 - **Difficulty**: `#diff/difficulty` (e.g., `#diff/trivial` | `#diff/easy` | `#diff/medium` | `#diff/hard`)
+- **Binding**: `#bind/property` (e.g., `#bind/coding` | `#bind/pushUps`)
 
 ### CompletedAt
 
@@ -62,6 +63,15 @@ By default, difficulty earnings are as follows:
 ### Counters
 
 You can use counters for common and recurring tasks. If a counter has a goal and it reaches it, the task automatically becomes done.
+
+#### With `#bind`
+
+You can bind your counter to frontmatter property in daily note.
+
+> [!NOTE]
+> When you click the counter on the next day, it starts counting fresh numbers.  
+> - Previous day: `#count/3` + `#bind/coding` = `coding: 3` 
+> - Next day: `#count/5` + `#bind/coding` = `coding: 2`
 
 #### With `#diff`
 
