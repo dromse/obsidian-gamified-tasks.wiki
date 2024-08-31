@@ -211,14 +211,14 @@ It saves to history only if:
 
 To empower users with more flexibility in filtering and displaying tasks based on their own criteria, our team (consisting of just one member) has introduced a new feature called **Conditions** using `#if` tag.
 
-### Where conditions store
+### Where are conditions stored?
 
 By default, the plugin scans the `Conditions/` folder for available JavaScript files that define these conditions.  
 However, you can customize this behavior. If you'd prefer to keep your condition scripts in a more discreet location, such as `.scripts/`, or even directly in the root directory `/`, you can easily change the default folder in the plugin settings.
 
-### How to create conditions
+### How to create conditions?
 
-To create a condition, add a JavaScript file that defines your custom logic. For instance, you could write a script that returns true or false depending on the specific day of the week.
+To create a condition, add a JavaScript file that defines your custom logic. For instance, you could write a script that returns true or false depending on the specific day of the week:
 
 ```javascript
 // weekday.js
@@ -235,7 +235,7 @@ To create a condition, add a JavaScript file that defines your custom logic. For
 export default weekday
 ```
 
-Or filter by date range
+Or filter by date range:
 
 ```javascript
 // range.js
@@ -252,7 +252,7 @@ export default (arg) => {
 }
 ```
 
-### How to use conditions
+### How to use conditions?
 
 Using conditions is straightforward. Simply add a tag with your desired condition to a task in the main editor or within the plugin.  
 Here are some examples:
@@ -264,13 +264,13 @@ Here are some examples:
 
 ![image](https://github.com/user-attachments/assets/8148e844-3338-48e3-9174-634de317bf7b)
 
-Also you can leverage conditions without using argument parameter for example
+Also you can leverage conditions without using argument parameter for example:
 
 ```markdown
 - [ ] go hiking #if/good-weather
 ```
 
-And the code for condition using fetch API to get current weather from Open-Meteo.
+And the code for condition using fetch API to get current weather from Open-Meteo:
 
 ```javascript
 // good-weather.js
