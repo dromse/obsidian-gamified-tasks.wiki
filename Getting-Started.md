@@ -301,7 +301,7 @@ export default async function() {
 }
 ```
 
-### How to show conditions
+### How to show conditions?
 
 Once you've added conditions to your tasks, enable the filter in the plugin's UI:
 
