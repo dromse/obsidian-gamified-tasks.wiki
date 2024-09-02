@@ -191,8 +191,6 @@ If a task doesn't have the `#diff` tag in its history, it is saved with a `0` ba
 🌴 relax one day | 1500 | you worked hard you deserve it.
 ```
 
-Here's a corrected version:
-
 ## History
 
 - The history file stores all your earnings and spendings.  
