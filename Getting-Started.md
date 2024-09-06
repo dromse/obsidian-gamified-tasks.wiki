@@ -220,10 +220,10 @@ To create a condition, add a JavaScript file that defines your custom logic. For
 
 ```javascript
 // weekday.js
-​const weekday = (arg) => {
+const weekday = (arg) => {
     const dayOfWeek = new Date().toLocaleDateString('en-US', { weekday: 'long' }).toLowerCase()
 
-    ​if(dayOfWeek === arg) {
+    if(dayOfWeek === arg) {
         return true;
     }
 
