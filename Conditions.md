@@ -1,4 +1,4 @@
-To empower users with more flexibility in filtering and displaying tasks based on their own criteria, our team (consisting of just one member) has introduced a new feature called **Conditions** using the `#if` tag.
+To empower users with more flexibility in filtering and displaying tasks based on their own criteria, our team (consisting of just one member) has introduced a new feature called **Conditions** (from v1.5.0) using the `#if` tag.
 
 ### Where are conditions stored?
 
