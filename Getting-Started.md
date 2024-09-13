@@ -52,9 +52,11 @@ You can use the following statuses:
 - [x] watch video about optimization #diff/easy ✅ [[2024-03-13|2024-03-13 | 21:46]]
 ```
 
-### Difficulty
+### What is Difficulty and how to use it?
 
-By default, difficulty earnings are as follows:
+Difficulty quantifies the effort needed to complete a task, helping prioritize work and track rewards based on challenge. Tasks are assigned a difficulty level, which determines their earnings.
+
+By default, completing tasks rewards you with the following coins:
 
 - Trivial - 0.1
 - Easy - 1
