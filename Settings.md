@@ -14,3 +14,7 @@ WIP
 ## Sorting (1.6+)
 
 WIP
+
+## Difficulty
+
+WIP
