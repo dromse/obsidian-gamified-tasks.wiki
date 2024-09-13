@@ -7,5 +7,6 @@ You can use any date format with Moment.js [docs](https://momentjs.com/docs/#/di
 **On complete task, it shows this:**  
 ![image](https://github.com/user-attachments/assets/3c9f15b6-5225-4a90-8715-fdee5639624a)
 
-## Change sorting type and order (1.6+)
+## Sorting (1.6+)
 
+WIP
