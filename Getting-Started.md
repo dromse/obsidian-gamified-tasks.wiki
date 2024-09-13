@@ -1,8 +1,6 @@
 Welcome to **Gamified Tasks**, Honor User!  
 With this plugin, you can efficiently manage your tasks using a variety of craft tags. Let's dive in and explore how you can enhance your productivity by implementing the simplicity of markdown tasks and rewards system provided by the plugin.
 
-## Task Tracking
-
 ## How to create task?
 
 Just create a task in any note of your vault, like in example below:
