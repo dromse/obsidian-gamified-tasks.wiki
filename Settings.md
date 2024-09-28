@@ -13,7 +13,10 @@ WIP
 
 ## Sorting (1.6+)
 
-WIP
+The plugin's sorting logic is based on type, order, and a `sort after limit` flag. Sorting types include `numerical`, `alphabetical`, and `any`.
+The order can be `ascending` or `descending` (for the `any` type, selecting `descending` will simply reverse the list). A boolean flag determines whether sorting occurs before or after limiting the number of tasks.
+
+![image](https://github.com/user-attachments/assets/e88db8c8-cbce-4688-9912-aa0a04065b2b)
 
 ## Difficulty
 
