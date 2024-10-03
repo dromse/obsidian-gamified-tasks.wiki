@@ -9,7 +9,7 @@ You can use any date format with Moment.js [docs](https://momentjs.com/docs/#/di
 
 ## Filters
 
-WIP
+![image](https://github.com/user-attachments/assets/7309c7f7-a450-45fd-bc01-71a88f145821)
 
 ## Sorting (1.6+)
 
@@ -24,7 +24,9 @@ You can add new difficulties, or customize older ones to match your desired coin
 
 ![image](https://github.com/user-attachments/assets/19029c10-b01d-45fb-978b-eec6493b57ef)
 
-## Rewards
+## Rewards 
+
+### Toggle credit mode (1.7+)
 
 You can use `toggle credit mode` to bypass the restriction of purchasing rewards without sufficient coins in your balance. This feature is useful when you want to claim rewards early, allowing you to pursue your goals sooner and reward yourself. You can then pay off the balance once you've earned enough coins.
 ![image](https://github.com/user-attachments/assets/81448d05-3788-4b9e-b453-552cc6e5b8a1)
