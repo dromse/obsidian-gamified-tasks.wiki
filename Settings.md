@@ -20,4 +20,14 @@ The order can be `ascending` or `descending` (for the `any` type, selecting `des
 
 ## Difficulty
 
-WIP
+You can add new difficulties, or customize older ones to match your desired coin earning.
+
+![image](https://github.com/user-attachments/assets/19029c10-b01d-45fb-978b-eec6493b57ef)
+
+## Rewards
+
+You can use `toggle credit mode` to bypass the restriction of purchasing rewards without sufficient coins in your balance. This feature is useful when you want to claim rewards early, allowing you to pursue your goals sooner and reward yourself. You can then pay off the balance once you've earned enough coins.
+![image](https://github.com/user-attachments/assets/81448d05-3788-4b9e-b453-552cc6e5b8a1)
+  
+You can still buy even with a negative balance:  
+![image](https://github.com/user-attachments/assets/c1a2dd5b-f30d-4a15-8c13-a81aef327289)
