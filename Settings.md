@@ -33,3 +33,14 @@ You can use `toggle credit mode` to bypass the restriction of purchasing rewards
   
 You can still buy even with a negative balance:  
 ![image](https://github.com/user-attachments/assets/c1a2dd5b-f30d-4a15-8c13-a81aef327289)
+
+## Tasks
+
+### Toggle negative counter (1.7+)
+
+![image](https://github.com/user-attachments/assets/4c27998b-1b5b-4882-bfe1-cad27b31f706)
+
+### Show groups collapsed by default (1.8+)
+
+![image](https://github.com/user-attachments/assets/4f6d0201-b31a-4b17-a857-5b2bee6114b4)
+
