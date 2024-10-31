@@ -211,3 +211,27 @@ It saves to history only if:
 - The task has `#diff`.
 - The task has `#every`.
 - A reward is given.
+
+## How to use groups?
+
+Want to organize tasks easily? Just add the `#group` tag! 
+
+> [!NOTE]
+> `#group` works in the entire vault, so you can group your tasks from different notes into one group.
+
+### Example in a Markdown File:
+
+```markdown
+- [ ] task 1 #group/test
+- [ ] task 2 #group/test
+```
+
+### How it Looks in the Plugin UI:
+
+![image](https://github.com/user-attachments/assets/3f8ababf-2f8f-4a2c-be26-d5b4345e9012)
+
+Clicking on a group allows you to hide or show tasks:
+
+![image](https://github.com/user-attachments/assets/6211c434-cb6b-42ba-b083-78f2bb716eab)
+
+By default, all groups are opened on start, you can change this behavior in [the settings](https://github.com/dromse/obsidian-gamified-tasks/wiki/Settings#show-groups-collapsed-by-default-18)
